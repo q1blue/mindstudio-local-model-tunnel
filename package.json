@@ -47,7 +47,7 @@
     "marked-terminal": "^7.3.0",
     "ollama": "^0.6.3",
     "open": "^11.0.0",
-    "puppeteer-core": "^24.42.0",
+    "puppeteer-core": "^26.0.0",
     "react": "^19.2.5",
     "ws": "^8.20.0"
   },
@@ -59,7 +59,7 @@
     "@types/ws": "^8.18.1",
     "prettier": "^3.8.2",
     "ts-node": "^10.9.2",
-    "tsup": "^8.5.1",
+    "tsup": "^9.0.0",
     "typescript": "^6.0.2"
   },
   "publishConfig": {
